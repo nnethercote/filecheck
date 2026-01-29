@@ -41,7 +41,7 @@
 //! //   nextln: 97
 //! //   not: $NUM
 //! fn main() {
-//!     for p in (2..10).filter(|&x| is_prime(x)) {
+//!     for p in (2..100).filter(|&x| is_prime(x)) {
 //!         println!("{}", p);
 //!     }
 //! }
